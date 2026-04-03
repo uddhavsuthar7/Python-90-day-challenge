@@ -2,7 +2,7 @@
 import pandas as pd
 
 # STEP 1: Load dataset
-df = pd.read_csv("c:\\Users\\sutha\\Desktop\\ecommerce_dataset_updated.csv")
+df = pd.read_csv("e:> video > 26-1-2026 > ecommerce_dataset_updated.csv")
 
 # STEP 2: Data Cleaning
 
@@ -46,7 +46,7 @@ print("\nDiscount Impact:\n", discount_analysis)
 top_users = df.groupby('User_ID')['Final_Price(Rs.)'].sum().sort_values(ascending=False)
 print("\nTop Customers:\n", top_users.head())
 
-output_path = r"c:\\Users\\sutha\\Desktop\\ecommerce_dataset_updated.csv"
+output_path = r"e:> video > 26-1-2026 > ecommerce_dataset_updated.csv"
 df.to_csv(output_path, index=False)
 
 print(f"\n✅ Cleaned data saved at: {output_path}")
